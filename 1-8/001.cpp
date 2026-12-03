@@ -2,7 +2,7 @@
 #include <climits>
 
 int main() {
-	int arr[] = {/ 12, 35, 1, 10, 34, 35, 1 };
+	int arr[] = { 12, 35, 1, 10, 34, 35, 1 };
 	// int arr[] = { 35, 35, 35, 35, 35};
 	int size = sizeof(arr) / sizeof(arr[0]);
 	int largest = 0;
